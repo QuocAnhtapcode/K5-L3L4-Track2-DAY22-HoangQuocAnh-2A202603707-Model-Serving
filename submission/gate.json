@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Giữ sai lệch phân phối thấp, yêu cầu trùng top-1 ít nhất 90% và chấp nhận tụt tối đa 1 câu trên bộ 30 task LogiX."
 }
